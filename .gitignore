@@ -1,0 +1,39 @@
+# Flutter and Dart
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+coverage/
+**/generated_plugin_registrant.*
+**/GeneratedPluginRegistrant.java
+**/generated_plugins.cmake
+
+# Android and Gradle
+.gradle/
+.gradle-codex/
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/google-services.json
+*.jks
+*.keystore
+
+# Firebase and backend secrets
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+backend/.env
+backend/node_modules/
+npm-debug.log*
+
+# Editors and local tooling
+.idea/
+.vscode/
+.toolhome/
+*.iml
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
